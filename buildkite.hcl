@@ -17,7 +17,7 @@ version "3.36.0" "3.37.1" "3.38.0" "3.38.1" "3.39.0" "3.40.0" "3.41.1" "3.42.0"
         "3.44.0" "3.44.1" "3.45.0" "3.46.0" "3.47.0" "3.48.1" "3.49.2" "3.50.0" "3.51.0"
         "3.51.1" "3.52.1" "3.53.0" "3.54.0" "3.54.1" "3.54.2" "3.55.0" "3.56.0" "3.57.0"
         "3.58.0" "3.59.0" "3.59.1" "3.60.0" "3.61.1" "3.64.0" "3.64.1" "3.66.0" "3.67.0"
-        "3.68.0" "3.69.0" "3.70.0" "3.71.0" {
+        "3.68.0" "3.69.0" "3.70.0" "3.71.0" "3.74.0" {
   strip = 1
 
   auto-version {
@@ -198,4 +198,8 @@ sha256sums = {
   "https://github.com/buildkite/cli/releases/download/v3.71.0/bk_3.71.0_linux_amd64.tar.gz": "9cf85d6b69222bef43749eede322e4f3839103f62703b72b689d9dd7347ce01e",
   "https://github.com/buildkite/cli/releases/download/v3.71.0/bk_3.71.0_macOS_amd64.zip": "f7bf72c48d53851bd0f172fb381905392e63eed94dd14a18e1d110e650a10aa8",
   "https://github.com/buildkite/cli/releases/download/v3.71.0/bk_3.71.0_linux_arm64.tar.gz": "6c065a509aede36903c73eed9cd68287b4a6f8b340e82676c89d0896dcde5ae9",
+  "https://github.com/buildkite/cli/releases/download/v3.74.0/bk_3.74.0_macOS_arm64.zip": "344073915a633efd3e593bea9362289afd92d99d16a25693b488461afbc2d183",
+  "https://github.com/buildkite/cli/releases/download/v3.74.0/bk_3.74.0_macOS_amd64.zip": "c4eccc4f75028f433721661cb08bec84c23fc8b84fd68653a06b3a6ce47df4ce",
+  "https://github.com/buildkite/cli/releases/download/v3.74.0/bk_3.74.0_linux_arm64.tar.gz": "4efd91e10635f175dede3d73b0df1d8e0bb376b69d401e3ed3f9d663c96e2190",
+  "https://github.com/buildkite/cli/releases/download/v3.74.0/bk_3.74.0_linux_amd64.tar.gz": "ac47d5531e22b3691f9891efd3003d35f282fee015d9146491ba7f7d0188243a",
 }
