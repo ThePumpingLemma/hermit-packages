@@ -10,7 +10,7 @@ version "0.19.0" "0.20.0" "0.21.0" "0.22.0" "0.23.0" "0.24.0" "0.24.1" "0.25.0"
         "0.42.1" "0.43.0" "0.44.0" "0.45.0" "0.45.1" "0.46.0" "0.47.0" "0.48.0" "0.49.0"
         "0.50.0" "0.51.0" "0.52.0" "0.53.0" "0.54.0" "0.54.1" "0.55.0" "0.56.0" "0.57.0"
         "0.58.0" "0.58.1" "0.59.0" "0.60.0" "0.61.0" "0.62.0" "0.62.1" "0.63.0" "0.63.1"
-        "0.64.0" {
+        "0.64.0" "0.65.0" {
   auto-version {
     github-release = "controlplaneio-fluxcd/flux-operator"
   }
@@ -233,4 +233,8 @@ sha256sums = {
   "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.0/flux-operator_0.64.0_darwin_amd64.tar.gz": "a2ddbd890d9acedf83d5932bc9796bbce521391e0b1478bc8b09d68e3c1f579d",
   "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.0/flux-operator_0.64.0_linux_arm64.tar.gz": "0eccc9ea5f889b6581c3ec5878f74df1345e111b68e5e0ab8642d68319d1e61e",
   "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.0/flux-operator_0.64.0_linux_amd64.tar.gz": "003ea10201e5151f9e8df42bf78738bf3ef14f9afaa1e357417b024d0b6cc8ae",
+  "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator_0.65.0_linux_arm64.tar.gz": "f112ee1a96e735a492b39f82b7084e4c1146f601dece3919e3c283bd0af190b7",
+  "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator_0.65.0_darwin_amd64.tar.gz": "c04913fb51cabd05200d5959d553ec8ba7c8fbc32d61244e4028ce6881620e83",
+  "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator_0.65.0_linux_amd64.tar.gz": "c80fbf938cb8e107b397805d5d2407ad2eb64250c5e9a6c5343f99d2a79be2a2",
+  "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator_0.65.0_darwin_arm64.tar.gz": "8fa11434e2a2fc6c7a796126dc63bc3fc40e9c6c7ce784996a6fbab6dd1e291f",
 }
