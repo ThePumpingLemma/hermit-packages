@@ -27,7 +27,7 @@ version "2.7.0" "2.8.0" "2.9.1" "2.9.2" "2.9.3" "2.10.0" "2.12.0" {
   }
 }
 
-version "2.13.1" "2.14.0" "2.15.0" "2.15.1" {
+version "2.13.1" "2.14.0" "2.15.0" "2.15.1" "2.17.0" {
   platform "darwin" {
     vars = {
       "os_": "macos",
@@ -70,4 +70,8 @@ sha256sums = {
   "https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-macos-x86_64": "ffe9bb18b23d5ed1eae50237aecdbb523d016e96da0bd4e7aa432040acfc3fde",
   "https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-macos-arm64": "5c09f3213f8e40406abe048233d985eebef336d4a6a20021be47fadb6cf480a2",
   "https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-linux-arm64": "f6198ef8090f404dbb771abfee086eb8c48ac177f30da7fd3510aca35b344b5d",
+  "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-macos-arm64": "bb33421eb8104943f62039656aeb8396a2fbc129a3f83f658217c54ca10c04f2",
+  "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-macos-x86_64": "e72f0589bdc81a19cc83e4f5ca2f8c74be812fc6c158aacc04a3b56cfe944dc4",
+  "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-arm64": "10253e832d05a2a0abeae267260d2b046517b7e6249340f55672b6eb300f6ecf",
+  "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-x86_64": "f6b18723466c74b16396a3d9a7018a7822592978a7246ddb6f4e2de1357706b3",
 }

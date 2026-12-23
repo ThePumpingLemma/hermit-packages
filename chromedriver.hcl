@@ -47,7 +47,7 @@ version "147.0.7710.0" "147.0.7712.0" "147.0.7714.0" "147.0.7716.0" "147.0.7718.
         "160.0.8160.0" "160.0.8164.0" "160.0.8168.0" "160.0.8172.0" "160.0.8174.0" "160.0.8178.0"
         "160.0.8182.0" "160.0.8186.0" "160.0.8190.0" "160.0.8194.0" "161.0.8197.0" "161.0.8202.0"
         "161.0.8205.0" "161.0.8209.0" "161.0.8213.0" "161.0.8216.0" "161.0.8219.4" "162.0.8221.0"
-        "162.0.8225.0" "162.0.8229.0" {
+        "162.0.8225.0" "162.0.8229.0" "162.0.8233.0" {
   auto-version {
     json {
       url = "https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json"
@@ -654,4 +654,7 @@ sha256sums = {
   "https://storage.googleapis.com/chrome-for-testing-public/162.0.8229.0/mac-x64/chromedriver-mac-x64.zip": "8f33cb044545b4a5759536c26d6494592c9c19e011148903b64bbabe5727bf03",
   "https://storage.googleapis.com/chrome-for-testing-public/162.0.8229.0/linux64/chromedriver-linux64.zip": "770f83646f7c776e92be56208114bf4bf7a4162d1ddf116877aacdc651c2d5b2",
   "https://storage.googleapis.com/chrome-for-testing-public/162.0.8229.0/mac-arm64/chromedriver-mac-arm64.zip": "721c37aedba17fb6516d10875c9e418a969f0ae52b41c95bf35b2be8cf5e3492",
+  "https://storage.googleapis.com/chrome-for-testing-public/162.0.8233.0/mac-arm64/chromedriver-mac-arm64.zip": "c787b68b48fa9a70d60f7c2383f058c2d9924cda4bd1131a1010d6b2f957a661",
+  "https://storage.googleapis.com/chrome-for-testing-public/162.0.8233.0/linux64/chromedriver-linux64.zip": "a64aab3b2c4f01117054fe1f921cbd49e8643a5318563c9688cc34f14e3ae52e",
+  "https://storage.googleapis.com/chrome-for-testing-public/162.0.8233.0/mac-x64/chromedriver-mac-x64.zip": "67ef86e7926f5c7fabde5f24d0783845094d4f74e50f98815bf44448a99fc439",
 }
