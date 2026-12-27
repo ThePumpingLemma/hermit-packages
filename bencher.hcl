@@ -37,7 +37,7 @@ on "unpack" {
 }
 
 version "0.6.7" "0.6.12" "0.6.13" "0.6.14" "0.6.15" "0.6.16" "0.6.17" "0.6.19"
-        "0.6.20" "0.6.21" "0.6.22" {
+        "0.6.20" "0.6.21" "0.6.22" "0.6.23" {
   auto-version {
     github-release = "bencherdev/bencher"
   }
@@ -88,4 +88,8 @@ sha256sums = {
   "https://github.com/bencherdev/bencher/releases/download/v0.6.22/bencher-v0.6.22-linux-arm-64": "5075331e603b6d9e675e95da30f8bee440c6dea04bf9021fefa507189e64d7f6",
   "https://github.com/bencherdev/bencher/releases/download/v0.6.22/bencher-v0.6.22-linux-x86-64": "7383f3dd92b77b014bee84440580c174662eddd7119dce7a5f37f5894ba97f59",
   "https://github.com/bencherdev/bencher/releases/download/v0.6.22/bencher-v0.6.22-macos-x86-64": "c55173b8c680dd061318162fda35becc4bfea832a0073923abe2962dc9bced66",
+  "https://github.com/bencherdev/bencher/releases/download/v0.6.23/bencher-v0.6.23-macos-arm-64": "7f7fd2a9a084a8b3a1b1b4a2c85b6ecd0c5061b8d9337a07bb321742bcb70fd9",
+  "https://github.com/bencherdev/bencher/releases/download/v0.6.23/bencher-v0.6.23-linux-arm-64": "696485f020632a5a9cfe2b7982ccdfa4e7ce9b846802dad513c7ec8ae5ac95e9",
+  "https://github.com/bencherdev/bencher/releases/download/v0.6.23/bencher-v0.6.23-macos-x86-64": "76d0a9a6450c6301a11ca5f39a7a2bad129098a9a9d07ee773f36b5bb948b307",
+  "https://github.com/bencherdev/bencher/releases/download/v0.6.23/bencher-v0.6.23-linux-x86-64": "5e8031c6d23436623f5bb2e63eb88e4777fb584af1b65dd024a2c698eb341afa",
 }
