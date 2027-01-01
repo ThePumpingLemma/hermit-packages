@@ -23,7 +23,7 @@ version "0.17.7" "0.19.0" "0.20.1" "0.21.2" "0.21.5" "0.21.7" "0.21.9" "0.25.1"
 }
 
 version "1.0.0" "1.0.2" "1.0.3" "1.0.4" "1.1.0" "1.1.2" "1.2.1" "1.2.2" "1.3.0" "1.3.1"
-        "1.3.2" "1.3.3" "1.3.4" "1.4.0" "1.4.2" "1.5.0" {
+        "1.3.2" "1.3.3" "1.3.4" "1.4.0" "1.4.2" "1.5.0" "1.5.1" {
   platform "linux" {
     source = "https://github.com/steveyegge/beads/releases/download/v${version}/beads_${version}_${os}_${arch}.tar.gz"
   }
@@ -325,4 +325,8 @@ sha256sums = {
   "https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_linux_amd64.tar.gz": "a228b6b53687bc4cf20b4af9b6519d8dec2e0032ca22715f6f9a1a0bdcccaffb",
   "https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_darwin_arm64.tar.gz": "f6465569d18794221161a564e2062994a9e349a195a505f511351912375cd85e",
   "https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_darwin_amd64.tar.gz": "6d2e13c6ad2d81a2c56995063a6507a6be3e27d673551a98667f2d2bfa0b7982",
+  "https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_linux_arm64.tar.gz": "47e4b56969ad911cf6a44e5a9603cdf44325f7bcb52b3a891804d268b9ea21cd",
+  "https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_darwin_arm64.tar.gz": "4d49f7d4db9b5fa5aeddacd18281a8367744f9b7bdd113dea55aef9d4892942a",
+  "https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_darwin_amd64.tar.gz": "e189da8615fb6ecd3f43661caf1191f26d1cf13e264fbba6645b5dfc43d33bdc",
+  "https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_linux_amd64.tar.gz": "c9558741cf49a18d33d386c2fe1164a996756d2e8d3a4b29f49de14db1ba74db",
 }
